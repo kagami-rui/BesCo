@@ -1,0 +1,24 @@
+private_key_path: "./output/private_00.dat"
+broadcast_key_path: "./output/broadcast_00.dat"
+public_key_path_list:
+  - "./output/public_00.dat"
+  - "./output/public_01.dat"
+  - "./output/public_02.dat"
+  - "./output/public_03.dat"
+  - "./output/public_04.dat"
+
+index: 0
+leader_index: 1
+client_index: 0
+max_index: 4
+
+node_ip_list: ["192.168.133.135"]
+node_port_list: [12001, 12002, 12003, 12004, 12005]
+node_address_list: []
+
+report_m0_length: 1024
+report_m1_length: 1024
+report_generation_nano: 0
+report_check_nano: 0
+
+log_level: "info"
